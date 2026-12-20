@@ -4,11 +4,77 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tesla | Model 3</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css" />
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="js/main.js" defer></script>
   </head>
   <body>
-    <div class="text-lg text-red-500">Test</div>
+    <!-- Header -->
+    <header class="absolute inset-x-0 z-30 top-0 text-white">
+      <nav class="flex h-16 justify-between items-center px-10">
+        <a href="" class="text-xl font-bold tracking-[.45em]">TESLA</a>
+        <div class="flex items-center gap-7 text-sm font-semibold">
+          <a href="">Meet Model 3</a>
+          <a href="">Explore Models</a>
+          <a href="">Features</a>
+          <a href="">Charging</a>
+        </div>
+        <a href="" class="text-sm font-semibold">Specs</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="relative h-screen">
+        <!-- Image -->
+        <img
+          src="assets\images\hero-premium.avif"
+          alt=""
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+        <!-- Shade -->
+        <div class="hero-shade absolute inset-0"></div>
+        <!-- Content -->
+        <div
+          class="relative z-10 h-full flex flex-col items-center justify-between pt-20 pb-8 text-white"
+        >
+          <div class="w-full text-center">
+            <h1 class="text-3xl font-semibold tracking-light">
+              Model 3 Premium
+            </h1>
+            <p class="mt-3 text-xl">Sport Sedan</p>
+
+            <div class="mx-[100px] mt-7 grid grid-cols-2 gap-3">
+              <a
+                href=""
+                class="flex h-10 items-center justify-center rounded bg-[#3e6ae1] text-sm font-semibold"
+                >Explore Models</a
+              >
+              <a
+                href=""
+                class="flex h-10 items-center justify-center rounded bg-white text-sm text-[#171a20] font-semibold"
+                >View Specs</a
+              >
+            </div>
+          </div>
+          <!-- Dots -->
+          <div class="flex gap-3">
+            <button class="dot active h-3 w-3 rounded-full bg-white opacity-50"></button>
+            <button class="dot h-3 w-3 rounded-full bg-white opacity-50"></button>
+            <button class="dot h-3 w-3 rounded-full bg-white opacity-50"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Feature Section -->
+      <!-- Specs Section -->
+      <!-- Highlighed Features Section -->
+      <!-- Charging Details Section -->
+      <!-- Detailed Specs Section -->
+      <!-- Final Call Section -->
+    </main>
+
+    <!-- Footer -->
   </body>
 </html>
