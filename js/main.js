@@ -11,6 +11,7 @@ async function loadPage() {
     const data = await response.json();
 
     setupHeroSection(data.hero);
+    setupCoreFeaturesSection(data.features);
   } catch (error) {
     console.error(error);
   }
@@ -22,10 +23,7 @@ function setupHeroSection(hero) {
   const dotTemplate = document.querySelector("#dot-template");
   const dotButton = dotTemplate.content.firstElementChild;
 
-  const image = document.querySelector("#hero-image");
-  const title = document.querySelector("#hero-title");
   const subtitle = document.querySelector("#hero-subtitle");
-
   subtitle.textContent = hero.subtitle;
 
   for (const slide of hero.slides) {
@@ -33,10 +31,7 @@ function setupHeroSection(hero) {
 
     dot.addEventListener("click", () => {
       setActiveButton(dots, dot);
-
-      image.src = slide.image;
-      image.alt = slide.alt;
-      title.textContent = slide.title;
+      setImageAndTitle("hero", slide);
     });
 
     dots.append(dot);
@@ -47,6 +42,33 @@ function setupHeroSection(hero) {
   firstDot.click();
 }
 
+// Core Features Rendering
+function setupCoreFeaturesSection(features) {
+  const tabs = document.querySelector("#feature-tabs");
+  const tabTemplate = document.querySelector("#tab-template");
+  const tabButton = tabTemplate.content.firstElementChild;
+
+  const description = document.querySelector("#feature-description");
+
+  for (const feature of features) {
+    const tab = tabButton.cloneNode(true);
+
+    tab.textContent = feature.tab;
+
+    tab.addEventListener("click", () => {
+      setActiveButton(tabs, tab);
+      setImageAndTitle("feature", feature);
+      description.textContent = feature.description;
+    });
+
+    tabs.append(tab);
+  }
+
+  // By default, select the first dot
+  const firstDot = tabs.firstElementChild;
+  firstDot.click();
+}
+
 // /* -- Reusable Utility Functions --- *\
 function setActiveButton(group, selectedButton) {
   for (const button of group.children) {
@@ -54,6 +76,14 @@ function setActiveButton(group, selectedButton) {
   }
 }
 
+function setImageAndTitle(prefix, item) {
+  const image = document.querySelector(`#${prefix}-image`);
+  const title = document.querySelector(`#${prefix}-title`);
+
+  image.src = item.image;
+  image.alt = item.alt;
+  title.textContent = item.title;
+}
 // \* -- Reusable Utility Functions --- *\
 
 // Boostrapper

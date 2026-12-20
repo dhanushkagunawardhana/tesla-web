@@ -1,17 +1,23 @@
 body {
-    background: rgb(255, 255, 255);
+  background: rgb(255, 255, 255);
 }
 
 .hero-shade {
-    background: linear-gradient(
-        180deg,
-        rgba(0, 0, 0, 0.5),
-        transparent 38%,
-        transparent 72%,
-        rgba(0, 0, 0, 0.12)
-    );
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.5),
+    transparent 38%,
+    transparent 72%,
+    rgba(0, 0, 0, 0.12)
+  );
 }
 
 .dot.active {
-    opacity: 1;
+  opacity: 1;
+}
+
+.tab.active {
+  background-color: #171a20;
+  border-color: #171a20;
+  color: white;
 }
