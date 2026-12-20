@@ -1,0 +1,73 @@
+{
+  "hero": {
+    "subtitle": "Sport Sedan",
+    "slides": [
+      {
+        "title": "Model 3 Premium",
+        "image": "assets/images/hero-premium.avif",
+        "alt": "Silver Model 3 Premium driving on a road"
+      },
+      {
+        "title": "Model 3 Performance",
+        "image": "assets/images/hero-performance.avif",
+        "alt": "Model 3 Performance driving on a road"
+      },
+      {
+        "title": "Model 3",
+        "image": "assets/images/hero-model-3.avif",
+        "alt": "Model 3 driving on a road"
+      }
+    ]
+  },
+  "features": [
+    {
+      "tab": "Convenience",
+      "title": "Everyday Convenience",
+      "image": "assets/images/meet-convenience.avif",
+      "alt": "Model 3 convenience feature illustration",
+      "description": "A minimalist cabin and easy-to-use controls help make every drive feel effortless."
+    },
+    {
+      "tab": "Safety",
+      "title": "Engineered for Your Safety",
+      "image": "assets/images/meet-safety.avif",
+      "alt": "Model 3 safety feature illustration",
+      "description": "Impact-absorbing zones, a stiff passenger compartment and active safety features help protect everyone inside."
+    }
+  ],
+  "models": [
+    {
+      "tab": "Model 3",
+      "title": "Model 3",
+      "image": "assets/images/trim-model-3.avif",
+      "alt": "Model 3 exterior",
+      "stats": [
+        { "value": "321 mi", "label": "Range (EPA est.)" },
+        { "value": "5.8 s", "label": "0–60 mph" },
+        { "value": "24 cu ft", "label": "Cargo Space" }
+      ]
+    },
+    {
+      "tab": "Premium",
+      "title": "Model 3 Premium",
+      "image": "assets/images/trim-premium.avif",
+      "alt": "Model 3 Premium exterior",
+      "stats": [
+        { "value": "346 mi", "label": "Range (EPA est.)" },
+        { "value": "15 min", "label": "Recharge up to 185 miles" },
+        { "value": "AWD", "label": "Dual Motor" }
+      ]
+    },
+    {
+      "tab": "Performance",
+      "title": "Model 3 Performance",
+      "image": "assets/images/trim-performance.avif",
+      "alt": "Model 3 Performance exterior",
+      "stats": [
+        { "value": "528 hp", "label": "Peak Power" },
+        { "value": "2.9 s", "label": "0–60 mph" },
+        { "value": "163 mph", "label": "Top Speed" }
+      ]
+    }
+  ]
+}
