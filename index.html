@@ -41,7 +41,7 @@
           class="relative z-10 h-full flex flex-col items-center justify-between pt-20 pb-8 text-white"
         >
           <div class="w-full text-center">
-            <h1 id="hero-title" class="text-3xl font-semibold tracking-light">
+            <h1 id="hero-title" class="text-3xl font-semibold tracking-tight">
               Model 3 Premium
             </h1>
             <p id="hero-subtitle" class="mt-3 text-xl">Sport Sedan</p>
@@ -61,12 +61,6 @@
           </div>
           <!-- Dots -->
           <div id="hero-dots" class="flex gap-3"></div>
-
-          <template id="dot-template">
-            <button
-              class="dot h-3 w-3 rounded-full bg-white opacity-50"
-            ></button>
-          </template>
         </div>
       </section>
 
@@ -81,12 +75,6 @@
 
           <!-- Tabs -->
           <div id="feature-tabs" class="mt-10 flex justify-center gap-2"></div>
-
-          <template id="tab-template">
-            <button
-              class="tab rounded border border-gray-300 px-5 py-2 text-sm font-semibold"
-            ></button>
-          </template>
 
           <!-- Features Panel -->
           <div id="feature-panel">
@@ -122,6 +110,45 @@
       </section>
 
       <!-- Specs Section -->
+      <section class="bg-[#f4f4f4] px-5 py-28">
+        <div class="mx-auto max-w-6xl">
+          <h2 class="text-center text-5xl font-semibold tracking-tight">
+            Explore Model 3
+          </h2>
+
+          <!-- Tabs -->
+          <div id="model-tabs" class="mt-9 flex justify-center gap-2"></div>
+
+          <!-- Spec Panel -->
+          <div>
+            <div
+              class="mt-8 grid grid-cols-2 overflow-hidden rounded-lg bg-white"
+            >
+              <img
+                id="model-image"
+                src="G:\GitHub\dhanushkagunawardhana\stemlink-sep\tesla-web\assets\images\trim-model-3.avif"
+                alt=""
+                class="h-[450px] w-full object-cover"
+              />
+              <div class="flex flex-col justify-center p-12">
+                <h3 id="model-title" class="text-3xl font-semibold">Model 3</h3>
+
+                <div
+                  id="model-stats"
+                  class="mt-8 grid grid-cols-3 gap-3 border-y border-gray-200 py-6 text-center"
+                ></div>
+
+                <a
+                  href=""
+                  class="mt-8 inline-flex min-h-10 items-center justify-center rounded bg-[#3e6ae1] text-white px-6 text-sm font-semibold"
+                  >View Specs</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Highlighed Features Section -->
       <!-- Charging Details Section -->
       <!-- Detailed Specs Section -->
@@ -130,4 +157,22 @@
 
     <!-- Footer -->
   </body>
+
+  <!-- Templates -->
+  <template id="dot-template">
+    <button class="dot h-3 w-3 rounded-full bg-white opacity-50"></button>
+  </template>
+
+  <template id="tab-template">
+    <button
+      class="tab rounded border border-gray-300 px-5 py-2 text-sm font-semibold"
+    ></button>
+  </template>
+
+  <template id="stat-template">
+    <div>
+      <strong class="block text-2xl"></strong>
+      <span class="text-xs text-gray-600"></span>
+    </div>
+  </template>
 </html>

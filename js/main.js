@@ -12,6 +12,7 @@ async function loadPage() {
 
     setupHeroSection(data.hero);
     setupCoreFeaturesSection(data.features);
+    setupSpecsSection(data.models);
   } catch (error) {
     console.error(error);
   }
@@ -45,28 +46,42 @@ function setupHeroSection(hero) {
 // Core Features Rendering
 function setupCoreFeaturesSection(features) {
   const tabs = document.querySelector("#feature-tabs");
-  const tabTemplate = document.querySelector("#tab-template");
-  const tabButton = tabTemplate.content.firstElementChild;
 
+  setupTabs(features, tabs, showCoreFeaturesPanelData);
+}
+
+function showCoreFeaturesPanelData(feature) {
   const description = document.querySelector("#feature-description");
 
-  for (const feature of features) {
-    const tab = tabButton.cloneNode(true);
+  description.textContent = feature.description;
+  setImageAndTitle("feature", feature);
+}
 
-    tab.textContent = feature.tab;
+// Specs Section Rendering
+function setupSpecsSection(models) {
+  const tabs = document.querySelector("#model-tabs");
 
-    tab.addEventListener("click", () => {
-      setActiveButton(tabs, tab);
-      setImageAndTitle("feature", feature);
-      description.textContent = feature.description;
-    });
+  setupTabs(models, tabs, showModelSpecs);
+}
 
-    tabs.append(tab);
+function showModelSpecs(model) {
+  const stats = document.querySelector("#model-stats");
+  const statTemplate = document.querySelector("#stat-template");
+
+  setImageAndTitle("model", model);
+
+  stats.replaceChildren();
+
+  for (const stat of model.stats) {
+    const pair = statTemplate.content.cloneNode(true);
+    const value = pair.querySelector("strong");
+    const label = pair.querySelector("span");
+
+    value.textContent = stat.value;
+    label.textContent = stat.label;
+
+    stats.append(pair);
   }
-
-  // By default, select the first dot
-  const firstDot = tabs.firstElementChild;
-  firstDot.click();
 }
 
 // /* -- Reusable Utility Functions --- *\
@@ -83,6 +98,30 @@ function setImageAndTitle(prefix, item) {
   image.src = item.image;
   image.alt = item.alt;
   title.textContent = item.title;
+}
+
+function setupTabs(items, tabs, callback) {
+  const tabTemplate = document.querySelector("#tab-template");
+  const tabButton = tabTemplate.content.firstElementChild;
+
+  for (const item of items) {
+    const tab = tabButton.cloneNode(true);
+
+    tab.textContent = item.tab;
+
+    tab.addEventListener("click", () => {
+      setActiveButton(tabs, tab);
+
+      // Generic callback function
+      callback(item);
+    });
+
+    tabs.append(tab);
+  }
+
+  // By default, select the first dot
+  const firstTab = tabs.firstElementChild;
+  firstTab.click();
 }
 // \* -- Reusable Utility Functions --- *\
 
