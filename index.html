@@ -14,19 +14,19 @@
       <nav class="flex h-16 justify-between items-center px-10">
         <a href="" class="text-xl font-bold tracking-[.45em]">TESLA</a>
         <div class="flex items-center gap-7 text-sm font-semibold">
-          <a href="">Meet Model 3</a>
-          <a href="">Explore Models</a>
-          <a href="">Features</a>
-          <a href="">Charging</a>
+          <a href="#meet">Meet Model 3</a>
+          <a href="#trims">Explore Models</a>
+          <a href="#features">Features</a>
+          <a href="#charging">Charging</a>
         </div>
-        <a href="" class="text-sm font-semibold">Specs</a>
+        <a href="#specs" class="text-sm font-semibold">Specs</a>
       </nav>
     </header>
 
     <!-- Main Content -->
     <main>
       <!-- Hero Section -->
-      <section class="relative h-screen">
+      <section id="top" class="relative h-screen">
         <!-- Image -->
         <img
           id="hero-image"
@@ -65,7 +65,7 @@
       </section>
 
       <!-- Core Feature Section -->
-      <section class="px-5 py-28">
+      <section id="meet" class="px-5 py-28">
         <div class="mx-auto text-center">
           <h2 class="text-5xl font-semibold tracking-tight">Meet Model 3</h2>
           <p class="mt-4 text-xl font-medium">Sport sedan</p>
@@ -110,7 +110,7 @@
       </section>
 
       <!-- Specs Section -->
-      <section class="bg-[#f4f4f4] px-5 py-28">
+      <section id="trims" class="bg-[#f4f4f4] px-5 py-28">
         <div class="mx-auto max-w-6xl">
           <h2 class="text-center text-5xl font-semibold tracking-tight">
             Explore Model 3
@@ -150,12 +150,178 @@
       </section>
 
       <!-- Highlighed Features Section -->
+      <section id="features" class="px-5 py-28">
+        <div class="mx-auto max-w-6xl flex flex-col gap-10">
+          <div class="grid grid-cols-2 items-center gap-16">
+            <div>
+              <p
+                class="text-sm font-semibold uppercase tracking-widest text-gray-500"
+              >
+                Interior
+              </p>
+              <h2 class="mt-3 text-5xl font-semibold tracking-tight">
+                More Than the Basics
+              </h2>
+              <p class="mt-6 leading-7 text-gray-600">
+                A clean and precise interior provides everything you need inside
+                your cabin.
+              </p>
+              <div class="mt-9 border-l-4 border-[#3e6ae1] pl-5">
+                <h3 class="text-xl font-semibold">Ride With Comfort</h3>
+                <p class="mt-2 text-gray-600">
+                  Get first-row heated textile seats plus a heated steering
+                  wheel. Finished with premium materials throughout the cabin.
+                </p>
+              </div>
+            </div>
+            <img
+              src="G:\GitHub\dhanushkagunawardhana\stemlink-sep\tesla-web\assets\images\meet-convenience.avif"
+              alt=""
+              class="h-[460px] w-full rounded-lg bg-[#f4f4f4] object-cover"
+            />
+          </div>
+
+          <div class="grid grid-cols-2 items-center gap-16">
+            <img src="assets/images/meet-safety.avif" alt="" />
+            <div>
+              <p
+                class="text-sm font-semibold uppercase tracking-widest text-gray-500"
+              >
+                Safety
+              </p>
+              <h2 class="mt-3 text-5xl font-semibold tracking-tight">
+                Engineered for Your Safety
+              </h2>
+              <p class="mt-6 leading-7 text-gray-600">
+                Every vehicle is designed with impact-absorbing zones, a stiff
+                passenger compartment to minimize intrusion and multiple airbags
+                to help protect occupants.
+              </p>
+              <p class="mt-4 leading-7 text-gray-500">
+                Active safety features can help reduce impact severity or help
+                prevent accidents altogether.
+              </p>
+              <a
+                href=""
+                class="mt-7 inline-block border-b border-[#171a20] pb-1 text-sm font-semibold"
+                >Learn More</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Charging Details Section -->
+      <section id="charging" class="bg-[#171a20] text-white px-5 py-28">
+        <div class="mx-auto grid grid-cols-2 items-center gap-10">
+          <div>
+            <p
+              class="text-sm font-semibold uppercase tracking-widest text-gray-300"
+            >
+              Charging
+            </p>
+            <h2 class="mt-3 text-5xl font-semibold tracking-tight">
+              Built for Distance
+            </h2>
+            <p class="mt-6 max-w-lg leading-7 text-gray-300">
+              Go farther with convenient charging on the road. Model 3 can add
+              up to 170 miles of range in 15 minutes at a Supercharger.
+            </p>
+            <a
+              href=""
+              class="mt-8 inline-flex min-h-10 items-center justify-center bg-white text-[#171a20] rounded px-7 text-sm font-semibold hover:bg-gray-300 transition"
+              >View Charging Specs</a
+            >
+          </div>
+          <div class="grid grid-cols-2 gap-2 text-center">
+            <div class="bg-white/10 rounded-lg p-8">
+              <strong class="block text-5xl">321</strong>
+              <span class="mt-2 block text-sm text-gray-300"
+                >mi range (EPA est.)</span
+              >
+            </div>
+            <div class="bg-white/10 rounded-lg p-8">
+              <strong class="block text-5xl">170</strong>
+              <span class="mt-2 block text-sm text-gray-300"
+                >miles added in 15 minutes</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Detailed Specs Section -->
+      <section id="specs" class="bg-[#171a20] px-5 py-28 text-white">
+        <div class="mx-auto grid max-w-6xl grid-cols-2 items-center gap-16">
+          <img
+            src="assets/images/specs-model-3.avif"
+            alt="Model 3 specifications illustration"
+            class="w-full rounded-lg bg-[#171a20]"
+          />
+          <div>
+            <h2 class="text-5xl font-semibold tracking-tight">Model 3 Specs</h2>
+            <p class="mt-2 text-gray-300">Rear-Wheel Drive</p>
+            <dl class="mt-8 grid grid-cols-2 gap-x-8 gap-y-6 text-sm">
+              <div class="border-t border-gray-600 pt-3">
+                <dt class="font-semibold">Range (EPA est.)</dt>
+                <dd class="mt-2 text-gray-300">321 mi</dd>
+              </div>
+              <div class="border-t border-gray-600 pt-3">
+                <dt class="font-semibold">Acceleration</dt>
+                <dd class="mt-2 text-gray-300">5.8 s 0–60 mph</dd>
+              </div>
+              <div class="border-t border-gray-600 pt-3">
+                <dt class="font-semibold">Drive</dt>
+                <dd class="mt-2 text-gray-300">Rear-Wheel Drive</dd>
+              </div>
+              <div class="border-t border-gray-600 pt-3">
+                <dt class="font-semibold">Cargo</dt>
+                <dd class="mt-2 text-gray-300">24 cu ft</dd>
+              </div>
+              <div class="border-t border-gray-600 pt-3">
+                <dt class="font-semibold">Seating</dt>
+                <dd class="mt-2 text-gray-300">5 seats</dd>
+              </div>
+              <div class="border-t border-gray-600 pt-3">
+                <dt class="font-semibold">Supercharging Max</dt>
+                <dd class="mt-2 text-gray-300">225 kW Max</dd>
+              </div>
+            </dl>
+            <a
+              class="mt-8 inline-block border-b border-white pb-1 text-sm font-semibold"
+              href="#trims"
+            >
+              Explore Models
+            </a>
+          </div>
+        </div>
+      </section>
+
       <!-- Final Call Section -->
+      <section class="bg-[#f4f4f4] px-5 py-20 text-center">
+        <h2 class="text-5xl font-semibold">Model 3</h2>
+        <a
+          class="mt-8 inline-flex min-h-10 items-center justify-center rounded bg-[#3e6ae1] px-12 text-sm font-semibold text-white hover:bg-[#345ac2]"
+          href="#trims"
+        >
+          Explore Models
+        </a>
+      </section>
     </main>
 
     <!-- Footer -->
+    <footer class="px-5 py-9 text-center text-xs text-gray-600">
+      <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sequi
+        asperiores sed dicta voluptates officia in velit ullam quae ut nihil.
+      </p>
+      <div class="mt-4 flex justify-center gap-x-6">
+        <a href="#top" class="hover:underline">Back to Top</a>
+        <a href="#meet" class="hover:underline">Meet model 3</a>
+        <a href="#charging" class="hover:underline">Charging</a>
+        <a href="#specs" class="hover:underline">Specs</a>
+      </div>
+    </footer>
   </body>
 
   <!-- Templates -->

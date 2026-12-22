@@ -1,7 +1,12 @@
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: rgb(255, 255, 255);
 }
 
+/* Hero Styles */
 .hero-shade {
   background: linear-gradient(
     180deg,
@@ -12,6 +17,7 @@ body {
   );
 }
 
+/* Template Styles */
 .dot.active {
   opacity: 1;
 }
